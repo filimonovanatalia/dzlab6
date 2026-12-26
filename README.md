@@ -61,7 +61,8 @@ $$
 
 ## Блок-схема
 
-<img width="402" height="482" alt="image" src="https://github.com/user-attachments/assets/ddf6ef62-18e1-443f-848b-80378ad71b31" />
+<img width="732" height="592" alt="image" src="https://github.com/user-attachments/assets/c4e9e71e-d571-4a07-972d-f20312b61754" />
+
 
 
 
